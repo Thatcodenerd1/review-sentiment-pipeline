@@ -1,0 +1,10 @@
+{
+  "themes": {
+    "Onboarding / First 90 Days": ["onboarding", "first week", "first month", "90 days", "orientation", "started", "new hire", "ramp"],
+    "Management & Feedback": ["manager", "management", "1:1", "feedback", "check-in", "supervisor", "leadership"],
+    "Career Growth": ["promotion", "career", "growth", "advancement", "path", "skills", "learning", "development"],
+    "Tooling & Processes": ["tools", "tooling", "process", "crm", "software", "systems", "workflow", "automation"],
+    "Team Culture": ["culture", "team", "collaboration", "people", "environment", "inclusive", "diverse", "community"],
+    "Compensation": ["salary", "pay", "compensation", "benefits", "equity", "bonus", "stock", "raise"]
+  }
+}
